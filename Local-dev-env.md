@@ -5,4 +5,4 @@ bower install
 grunt
 ```
 
-You can access a sample app on `localhost:8000`
+You can access a sample app on `http://localhost:8000/sample/sample.html`
