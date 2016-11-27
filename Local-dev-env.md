@@ -28,4 +28,4 @@ bower install
 
 1. In another terminal window, run `grunt watch` and keep the window running.
   This process will make sure that whenever you change a file in the `/src` folder, everything is automatically rebuilt / compiled as needed.
-  > If you a have LiveReload browser extension installed, the sample app will automatically reload in the browser, should you change any file in the `/sample` folder as long as the `grunt watch` process is running.
+  > Install the LiveReload browser extension and **the sample app will automatically reload in the browser**, should you change any file in the `/sample` folder (as long as the `grunt watch` process is running).
