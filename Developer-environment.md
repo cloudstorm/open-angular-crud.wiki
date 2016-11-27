@@ -5,8 +5,6 @@ You'd need the following installed if you want to run the Grunt task.
 * `Ruby`
 * `RubyGems` and the following gems: `HAML`, `SASS`
 * `Node`
- 
-Grunt will complain if something is missing.
 
 ## Installation
 ```
