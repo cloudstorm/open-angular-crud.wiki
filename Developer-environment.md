@@ -1,5 +1,3 @@
-# Developer environment
-
 CloudStorm uses the Grunt front end automation tool.
 
 ## Before you start
