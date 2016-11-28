@@ -1,5 +1,7 @@
-### Nothing (apart from a dark shadow) shows up when I click "NEW"
+### Nothing shows up when I click "NEW" (apart from a dark shadow)
 Add `height: 100%` to `body` in your app's CSS,
+
+***
 
 ### _Error: [$injector:unpr] Unknown provider: randomResourceProvider <- randomResource_
 * Make sure your resource descriptor is properly set up
