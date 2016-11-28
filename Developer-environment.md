@@ -20,7 +20,7 @@ bower install
   This will do a fresh build from source, compile the needed files for distribution as well as put a sample app in the complied directory (`/bin`).  
 
   A simple http server is also started.  
-  You can access the sample app on `http://localhost:8000/sample/sample.html`.
+  You can access the sample app on `http://localhost:8000/sample.html`.
 
 1. In another terminal window, run `grunt watch` and keep the window running.
   This process will make sure that whenever you change a file in the `/src` folder, everything is automatically rebuilt / compiled as needed.
