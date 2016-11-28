@@ -1,5 +1,5 @@
-### Nothing shows up when I click "NEW" (apart from a dark shadow)
-Add `height: 100%` to `body` in your app's CSS,
+### My modal CS Wizard doesn't show up
+* Check if you set the `$uib-modal` options correctly, in particular, did you set windowTopClass: 'modal-wizard'?
 
 ***
 
