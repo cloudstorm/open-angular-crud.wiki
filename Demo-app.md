@@ -1,4 +1,4 @@
-Access the demo app here: [demo.cloudstom.io](demo.cloudstom.io)  
+Access the demo app here: [demo.cloudstom.io](http://demo.cloudstom.io)  
 Log in with `info@cloudstorm.io`/`cloudstorm` credentials or create your own user.
 
 The app is the `todo-list` rails sample application from the [Cloudstorm Rails Examples repository](https://github.com/cloudstorm/cloudstorm-rails-examples).
