@@ -12,7 +12,6 @@ git clone https://github.com/cloudstorm/cloudstorm.git
 cd cloudstorm
 sudo npm -g install grunt-cli karma bower
 npm install
-bower install
 ```
 
 ## How to build and run the project
@@ -25,3 +24,7 @@ bower install
 1. In another terminal window, run `grunt watch` and keep the window running.
   This process will make sure that whenever you change a file in the `/src` folder, everything is automatically rebuilt / compiled as needed.
   > Install the LiveReload browser extension and **the sample app will automatically reload in the browser**, should you change any file in the `/sample` folder (as long as the `grunt watch` process is running).
+
+## Releasing a new version
+`grunt bump` will increment the patch version, commit the repo, create a tag and push to origin
+[See other available commands](https://github.com/vojtajina/grunt-bump#usage-examples)
