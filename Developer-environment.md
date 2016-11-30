@@ -26,5 +26,7 @@ npm install
   > Install the LiveReload browser extension and **the sample app will automatically reload in the browser**, should you change any file in the `/sample` folder (as long as the `grunt watch` process is running).
 
 ## Releasing a new version
-`grunt bump` will increment the patch version, commit the repo, create a tag and push to origin
+1. `grunt bump` will increment the patch version, commit the repo, create a tag and push to origin
 [See other available commands](https://github.com/vojtajina/grunt-bump#usage-examples)
+1. `grunt cdn` will upload to AWS S3, our CDN (see `aws.config.js.sample` for how to set it up)
+1. `grunt deploy` will do 1+2
