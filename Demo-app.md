@@ -13,7 +13,7 @@ We use [CloudFlare](https://www.cloudflare.com/a/dns/cloudstorm.io) for DNS rela
 - Navigate to `/todo-list` folder
 - Execute `docker-compose build`
 - Execute `docker tag <containerId> cloudstorm/rails-todo-app:latest`, where `<containerId>` is the identifier of the container built in the previous step
-- Execute `docker login` (Use the following values: username is `cloudstorm`, password is the usual, email is `info@cloudstorm.io`
+- Execute `docker login`
 - Execute `docker push cloudstorm/rails-todo-app`
 
 ## Update demo app on EBS:
