@@ -21,6 +21,8 @@ npm install
   A simple http server is also started.  
   You can access the sample app on `http://localhost:8000/sample.html`.
 
+  If you want the sample app to be published on another port you can use the `--port` command line argument to specify the port (e.g.: `grunt --port=1234`).
+
 1. In another terminal window, run `grunt watch` and keep the window running.
   This process will make sure that whenever you change a file in the `/src` folder, everything is automatically rebuilt / compiled as needed.
   > Install the LiveReload browser extension and **the sample app will automatically reload in the browser**, should you change any file in the `/sample` folder (as long as the `grunt watch` process is running).
