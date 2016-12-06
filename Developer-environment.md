@@ -23,12 +23,22 @@ npm install
 
   > If you want the sample app to be published on another port you can use the `--port` command line argument to specify the port (e.g.: `grunt --port=1234`).
 
-1. In another terminal window, run `grunt watch` and keep the window running.
+2. In another terminal window, run `grunt watch` and keep the window running.
   This process will make sure that whenever you change a file in the `/src` folder, everything is automatically rebuilt / compiled as needed.
   > Install the LiveReload browser extension and **the sample app will automatically reload in the browser**, should you change any file in the `/sample` folder (as long as the `grunt watch` process is running).
+
+## How to run tests
+
+Run `grunt test`. This will start a process which will watch your source files and re-run the tests when you change them.
+
+> You can use `grunt test:unit` to initiate a single test run, which will exit after running all the tests once.
+
+Tests are automatically run for all commits on [codeship](https://app.codeship.com/projects/188767).
 
 ## Releasing a new version
 1. `grunt release` will increment the patch version, commit the repo, create a tag and push to origin
 [See other available commands](https://github.com/vojtajina/grunt-bump#usage-examples)
 1. `grunt cdn` will upload to AWS S3, our CDN (see `aws.config.js.sample` for how to set it up)
 1. `grunt deploy` will do 1+2
+
+  > You can test what a release would do by running `grunt testrelease`. This task will bump versions and rebuild the project but won't commit/push anything to the repository.
