@@ -24,12 +24,12 @@ npm install
   > If you want the sample app to be published on another port you can use the `--port` command line argument to specify the port (e.g.: `grunt --port=1234`).
 
 2. In another terminal window, run `grunt watch` and keep the window running.
-  This process will make sure that whenever you change a file in the `/src` folder, everything is automatically rebuilt / compiled as needed.
+  This process will make sure that whenever you change a file in the `/src` folder, everything is automatically rebuilt / compiled as needed, and will also run the tests.
   > Install the LiveReload browser extension and **the sample app will automatically reload in the browser**, should you change any file in the `/sample` folder (as long as the `grunt watch` process is running).
 
 ## How to run tests
 
-Run `grunt test`. This will start a process which will watch your source files and re-run the tests when you change them.
+Run `grunt test`. This will start a process which will watch your test related source files and re-run the tests when you change them.
 
 > You can use `grunt test:unit` to initiate a single test run, which will exit after running all the tests once.
 
