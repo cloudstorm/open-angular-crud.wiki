@@ -1,0 +1,1 @@
+scss files has to be registered to the cloudstorm.scss
