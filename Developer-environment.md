@@ -6,7 +6,7 @@ You'd need the following installed if you want to run the Grunt task.
 * `RubyGems` and the following gems: `HAML`, `SASS`
   * `brew install ruby`
   * `gem install haml`
-* * `gem install sass`
+  * `gem install sass`
 * `Node`
 
 ## Installation
