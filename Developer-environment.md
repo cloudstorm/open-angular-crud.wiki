@@ -4,8 +4,8 @@ CloudStorm uses the Grunt front end automation tool.
 You'd need the following installed if you want to run the Grunt task. 
 * `Ruby`
 * `RubyGems` and the following gems: `HAML`, `SASS`
-* * `brew install ruby`
-* * `gem install haml`
+  * `brew install ruby`
+  * `gem install haml`
 * * `gem install sass`
 * `Node`
 
